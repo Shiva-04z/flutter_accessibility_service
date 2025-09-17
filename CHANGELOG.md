@@ -1,4 +1,4 @@
-# Flutter Accessibility Service - Initial Release (0.0.1)
+# Flutter Accessibility Service - Initial Release (1.0.0)
 
 ## Initial Release Description
 
