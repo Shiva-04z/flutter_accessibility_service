@@ -32,11 +32,11 @@ class FlutterAccessibilityServicePlugin : FlutterPlugin, MethodCallHandler {
         eventChannel = EventChannel(flutterPluginBinding.binaryMessenger, "flutter_accessibility_service/events")
         eventChannel.setStreamHandler(object : EventChannel.StreamHandler {
             override fun onListen(arguments: Any?, events: EventChannel.EventSink?) {
-                AccessibilityService.eventSink = events
+                CustomAccessibilityService.eventSink = events
             }
 
             override fun onCancel(arguments: Any?) {
-                AccessibilityService.eventSink = null
+                CustomAccessibilityService.eventSink = null
             }
         })
 
@@ -57,7 +57,7 @@ class FlutterAccessibilityServicePlugin : FlutterPlugin, MethodCallHandler {
                 result.success(null)
             }
             "getScreenText" -> {
-                result.success(AccessibilityService.getLastScreenText())
+                result.success(CustomAccessibilityService.getLastScreenText())
             }
             "isTalkBackEnabled" -> {
                 result.success(isTalkBackEnabled())
@@ -84,10 +84,10 @@ class FlutterAccessibilityServicePlugin : FlutterPlugin, MethodCallHandler {
             }
             "performGlobalAction" -> {
                 val action = call.arguments as Int
-                result.success(AccessibilityService.performGlobalAction(action))
+                result.success(CustomAccessibilityService.performGlobalAction(action))
             }
             "getAccessibilityNodeInfo" -> {
-                result.success(AccessibilityService.getAccessibilityNodeInfo())
+                result.success(CustomAccessibilityService.getAccessibilityNodeInfo())
             }
             else -> {
                 result.notImplemented()
