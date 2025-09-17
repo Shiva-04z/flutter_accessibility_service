@@ -1,12 +1,12 @@
 name: flutter_accessibility_service
 description: A Flutter plugin that provides comprehensive accessibility services including screen reading, permission management, and accessibility features.
 version: 1.0.0
-homepage: https://github.com/your_username/flutter_accessibility_service
-repository: https://github.com/your_username/flutter_accessibility_service
+homepage: https://github.com/Shiva-04z/flutter_accessibility_service
+repository: https://github.com/Shiva-04z/flutter_accessibility_service
 
 environment:
-  sdk: ">=2.17.0 <3.0.0"
-  flutter: ">=2.5.0"
+   sdk: ">=2.17.0 <4.0.0"
+   flutter: ">=1.20.0" 
 
 dependencies:
   flutter:
